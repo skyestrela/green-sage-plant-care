@@ -27,6 +27,12 @@ Green Sage is a free-to-start plant care web app for identifying plants, checkin
 - [Privacy](https://www.greensage.co.uk/privacy)
 - [Terms](https://www.greensage.co.uk/terms)
 
+## Public discovery channels
+
+- [Green Sage on Product Hunt](https://www.producthunt.com/products/green-sage)
+- [Maker discussion: designing AI plant diagnosis for non-technical users](https://www.producthunt.com/p/general/what-i-learned-designing-ai-plant-diagnosis-for-non-technical-users)
+- [Green Sage plant-care pins on Pinterest](https://www.pinterest.com/GreenSageUK/plant-care-tips/)
+
 ## Responsible use
 
 Green Sage provides educational suggestions based on the information and images supplied. Plant identification and symptom suggestions can be uncertain. They are not a substitute for professional horticultural, veterinary, medical or emergency advice.
